@@ -230,25 +230,6 @@ h1 {
 
 /* Links Section */
 
-.section-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 12px;
-}
-
-.section-heading h2 {
-  font: 800 15px 'Manrope', sans-serif;
-  letter-spacing: -.02em;
-}
-
-.section-heading span {
-  color: #a0a5b7;
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: .16em;
-}
-
 .link-list {
   display: grid;
   gap: 10px;
@@ -370,38 +351,6 @@ h1 {
 .link-card:hover .link-arrow {
   color: var(--accent);
   transform: translate(2px, -2px);
-}
-
-/* Contact Button */
-
-.contact-button {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-
-  margin-top: 18px;
-  padding: 15px 18px;
-
-  border-radius: 15px;
-
-  color: #fff;
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: 700;
-
-  background: linear-gradient(110deg, #6658d3, #8a79e7);
-  box-shadow: 0 9px 20px rgba(102, 88, 211, .22);
-
-  transition: transform .25s, box-shadow .25s;
-}
-
-.contact-button:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 13px 25px rgba(102, 88, 211, .3);
-}
-
-.contact-button span:last-child {
-  font-size: 18px;
 }
 
 /* Footer */
